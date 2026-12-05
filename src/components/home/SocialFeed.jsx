@@ -63,11 +63,11 @@ const AccountCard = ({ account, index }) => (
       href={account.url}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`Connect on ${account.platform} (opens in a new tab)`}
+      aria-label={`Follow on ${account.platform} (opens in a new tab)`}
       className="mt-auto inline-flex w-full items-center justify-center whitespace-nowrap rounded-xl bg-blue-600 px-3 py-2 text-[13px] font-bold text-white shadow-md shadow-blue-600/20 transition-all hover:scale-[1.02] hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-600/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 @min-[14.5rem]:py-2.5 @min-[16.25rem]:px-4 @min-[16.25rem]:text-sm"
     >
       <ExternalLink className="mr-2 h-4 w-4 shrink-0" />
-      Connect<span className="hidden @min-[14.5rem]:inline">&nbsp;on {account.platform}</span>
+      Follow
     </a>
   </motion.div>
 );
